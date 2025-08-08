@@ -1,0 +1,15 @@
+{
+  "name": "leetcode-exercises",
+  "version": "1.0.0",
+  "description": "LeetCode Practice Workspace with automated test runner",
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/test-runner.js"
+  },
+  "devDependencies": {
+    "vitest": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
